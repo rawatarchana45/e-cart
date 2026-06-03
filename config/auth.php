@@ -36,9 +36,19 @@ return [
     */
 
     'guards' => [
+
+        // UserWaleGateKaGuard=>[
+        //     'driver'=>"Infomration ko kahan rkhega",
+        //     'provider'=>"lookup kahan se krega/Information shi h ya nahi isko verfiy kahan se krega"
+        // // ]
         'web' => [
             'driver' => 'session',
             'provider' => 'users',
+        ],
+
+        'admin' => [
+            'driver' => 'session',
+            'provider' => 'admins',
         ],
     ],
 
@@ -64,6 +74,10 @@ return [
             'driver' => 'eloquent',
             'model' => App\Models\User::class,
         ],
+        // 'admins' => [
+        //     'driver' => 'eloquent',
+        //     'model' => App\Models\Admin::class,
+        // ]
 
         // 'users' => [
         //     'driver' => 'database',

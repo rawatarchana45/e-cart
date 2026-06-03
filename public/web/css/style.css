@@ -1,0 +1,678 @@
+/* public/css/login.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: 0px auto;
+
+}
+
+.compact {
+    display: flex;
+    text-decoration: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    margin: 20px 50px;
+}
+
+.compact a {
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+    color: black;
+    margin: 0px 24px;
+}
+
+h1 {
+    font-style: normal;
+    margin-left: -30px;
+}
+
+
+.input-area .header {
+    display: flex;
+    align-items: center;
+    background: #f3f4f6;
+    /* light grey background */
+    border-radius: 6px;
+    /* rounded corners */
+    padding: 6px 10px;
+    width: 200px;
+    /* adjust width */
+}
+
+.input-area .header input {
+    /* flex: 1;  take full space */
+    border: none;
+    outline: none;
+    background: transparent;
+    /* transparent so grey of parent shows */
+    font-size: 14px;
+}
+
+.input-area .header span {
+    color: #666;
+    /* icon grey */
+    margin-left: 6px;
+    cursor: pointer;
+}
+
+.remote {
+    display: flex;
+    /* margin: 40px; */
+    align-items: center;
+    margin-top: 50px;
+    justify-content: space-between;
+
+}
+
+/* .add img {
+    width: 100%;
+    height: 550px;
+
+} */
+
+.slide {
+
+    /* margin: 0px 290px; */
+    margin-right: 350px;
+}
+
+.slide h1 {
+    font-style: normal;
+}
+
+.slide p {
+    font-size: 15px;
+    margin: 10px;
+
+}
+
+.headerlogin {
+    /* display: inline-block; */
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+.dashboard {
+    display: inline-block;
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #28a745, #218838);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    margin-left: 10px; /* optional: thoda gap login button se */
+}
+input {
+    margin: 0px 5px;
+    font-size: 15px;
+    border: none;
+
+}
+
+.formbutton {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.formbutton h5 {
+    display: inline;
+    color: red;
+    margin-top: 5px;
+
+}
+
+.loginpagebuttonss {
+
+    color: white;
+    flex-shrink: 0;
+    width: auto !important;
+    padding: 10px 20px;
+    border: none;
+}
+
+
+
+.footer {
+    display: flex;
+    justify-content: space-evenly;
+    /* margin: 50px 30px; */
+    width: 100%;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.904);
+    padding: 100px 20px;
+    margin-top: 100px;
+
+}
+
+.footer-heading {
+    font-size: 20px;
+    margin-bottom: 10px;
+
+
+}
+
+.footer-item p {
+    margin: 10px 0px;
+    font-size: .85rem;
+    ;
+}
+
+.items i {
+    margin-top: 10px;
+    margin: 8px 10px;
+}
+
+.product {
+
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+
+}
+
+.product-sidebar {
+    padding-top: 20px;
+    width: 300px;
+    border-right: 1px solid #222;
+
+}
+
+.productimage {
+    padding-top: 20px;
+    flex-grow: 1;
+}
+
+.productimage img {
+    width: 100%;
+
+}
+
+
+
+
+.leftarrow,
+.rightarrow {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    /* arrow size */
+    margin-top: 30px;
+    background-color: rgba(217, 217, 217, 0.4);
+}
+
+
+
+
+.product ul li {
+    list-style: none;
+    margin-left: 0px;
+    margin-bottom: 10px;
+    padding: 0px;
+
+
+}
+
+.saletop-heading {
+    display: flex;
+
+}
+
+/* .heading {
+    display: flex;
+    margin: 0px 10px;
+
+} */
+
+/* .heading h1 {
+    margin-top: 30px;
+ */
+
+
+.salerecode {
+    display: flex;
+}
+
+
+.sales-parent {
+    display: flex;
+    margin-top: 20px;
+}
+
+/* h1{
+    margin-top: 27px;
+    margin-left: 17px;
+} */
+
+.categorys h1 {
+    margin-left: 15px;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.categorys {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.categorys button {
+    height: 40px;
+    width: 50%;
+    background-color: rgba(165, 42, 42, 0.815);
+    border: none;
+    color: white;
+
+}
+
+.categoryimg {
+    display: flex;
+    justify-content: space-between;
+}
+
+.category {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.category h1 {
+    margin-left: 15px;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+/* .productview {
+    display: flex;
+    justify-content: space-evenly;
+}
+*/
+.listimg {
+    display: flex;
+    /* justify-content: space-between; */
+    flex-wrap: wrap;
+}
+
+/* .ourproduct {
+    display: flex;
+}
+
+.ourimg {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.oursimg {
+    display: flex;
+} */
+
+.maindiv {
+    display: flex;
+    padding: 0px 100px;
+
+}
+
+.add-cart-button {
+    width: 100%;
+
+    background-color: black;
+    color: white;
+    border: none;
+    font-weight: bold;
+    font-style: normal;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+
+}
+
+/* .topheading {
+    color: rgb(197, 6, 6);
+    margin-left: 10px;
+} */
+
+.const {
+    width: 90%;
+    margin: 0px auto;
+}
+
+.contain {
+    width: 90%;
+    margin: 0px auto;
+}
+
+.settime {
+    display: flex;
+}
+
+.bar {
+    margin-top: 60px;
+}
+
+.settime {
+    margin: 0px 300px;
+
+}
+
+span {
+    margin: 0px 13px;
+}
+
+.settime2 {
+    padding: 0px 300px;
+    font-size: 32px;
+    justify-content: space-evenly;
+}
+
+.sidearrow {
+    display: flex;
+    margin-left: 165px;
+
+}
+
+/* .salesimg {
+      justify-content: space-between;
+}
+.sales-parent{
+    justify-content: space-between;
+}
+
+.salesdescribtion h2 {
+    font-size: 15px;
+    margin: 0px 15px;
+} */
+/*
+.numbervies {
+    color: red;
+}
+
+.salesdescribtion span {
+    margin-right: 3px;
+} */
+
+
+
+.saless i {
+    color: #eba611;
+    margin-left: 4px;
+
+}
+
+
+.button button {
+    margin: 5px 550px;
+    margin-top: 20px;
+    background-color: rgba(177, 16, 16, 0.818);
+    width: 14%;
+    height: 50px;
+    color: white;
+    border: none;
+    font-size: 15px;
+
+}
+
+.categorypera {
+    display: flex;
+
+}
+
+.categorypera .leftarrow.rightarrow {
+    margin-right: 10px;
+}
+
+.categoryimg img {
+    margin: 20px 18px;
+}
+
+.const button {
+    width: 100px;
+    margin-top: -25px;
+
+}
+
+.listimg {
+    margin-top: 50px;
+    gap: 35px;
+
+}
+
+.clode {
+    color: rgba(255, 0, 0, 0.623);
+}
+
+.clodepera p {
+    display: flex;
+}
+
+.listimg span {
+    margin-left: -1px;
+}
+
+.listimg i {
+    color: #eba611;
+}
+
+.ourimg img {
+    margin-top: 40px;
+    gap: 35px;
+    justify-content: space-evenly;
+    padding: 0px 15px;
+
+}
+
+.cont {
+    display: flex;
+
+}
+
+.spantag i {
+    margin-top: 5px;
+    margin-left: 5px;
+    color: #eba611;
+}
+
+.ourimg p {
+    margin-left: 16px;
+}
+
+.doller {
+    color: rgba(255, 0, 0, 0.685)
+}
+
+.firsttag i {
+    color: #eba611;
+}
+
+.explorproduct button {
+    margin-left: 500px;
+    width: 13%;
+    margin-top: 50px;
+    height: 40px;
+    border: none;
+    background-color: brown;
+    color: white;
+}
+
+.arrivalimg img {
+    width: 1100px;
+    height: 500px;
+    margin-left: -60px;
+}
+
+.maindiv {
+    margin-top: 70px;
+    margin-left: 250px;
+    gap: 120px;
+}
+
+.mainlastdiv h4 {
+    color: black;
+    margin-top: 10px;
+    margin-left: -50px;
+}
+
+.mainlastdiv p {
+    font-size: 12px;
+    margin-left: -52px;
+
+}
+
+.sideimage img {
+    width: 100%;
+    height: 450PX;
+    margin-top: 90PX;
+}
+
+.explorproduct {
+    margin-top: 50PX;
+}
+
+.ourproduct {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ourproduct h1 {
+    font-size: 23px;
+    margin-left: 8px;
+}
+
+.topheading p {
+    margin: 30px;
+    margin-left: -50px;
+    color: black;
+
+}
+
+
+   /* input[type=number] {
+    width: 60px;
+     box ka size
+    padding: 6px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center
+     number center me
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+} */
+
+/* Chrome, Safari, Edge, Opera ke liye
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    opacity: 1;
+    /* arrows visible rahe */
+    /* width: 16px;
+    height: 20px;
+    cursor: pointer; */
+/* }  */
+
+
+.firstbutton button {
+    background-color: white;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    width: 180px;
+    height: 45px;
+    margin-left: 20px;
+    border: 2px solid #666;
+}
+
+.firstbuttons button {
+    background-color: white;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    width: 180px;
+    height: 45px;
+    margin: 20px;
+    border: 2px solid #666;
+}
+
+.mainbutton {
+    display: flex;
+    justify-content: space-between;
+}
+
+.couponcodebutton button {
+    background-color: white;
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    width: 270px;
+    height: 45px;
+    border: 2px solid #666;
+    margin-top: 70px;
+    text-align: left;
+}
+
+.couponcodebuttons button {
+    width: 175px;
+    margin-top: 50px;
+    height: 45px;
+    margin-top: 70px;
+    margin-left: 13px;
+
+
+
+}
+
+.midddlebutton {
+    display: flex;
+}
+
+
+
+.loginbutton {
+    margin-top: 50px;
+    font-size: 20px;
+    color: white;
+}
+
+.registertop {
+    display: flex;
+}
+
+.form input {
+    font-size: 20px;
+    border-bottom: 3px solid black;
+    margin-top: 2px;
+    width: 100%;
+}
+
+.form button {
+    width: 100%;
+    height: 40px;
+    background-color: rgb(101, 0, 0);
+}
